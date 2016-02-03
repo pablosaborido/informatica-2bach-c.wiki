@@ -1,4 +1,6 @@
-# Bajada
+# Actualización
+
+> cd informatica-2bach-c 
 
 > git fetch # Pregunta si hay cambios en el servidor
 
